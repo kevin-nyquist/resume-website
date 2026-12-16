@@ -1,145 +1,108 @@
 import '../css/Projects.css'
 import platform from '../features/Projects/assets/SitS_platform.jpeg'
 import caPage from '../features/Projects/assets/Carbon_Analytics_Page.jpeg'
+import data4GA from '../features/Projects/assets/data4GA.jpeg'
 import spotify_platform from '../features/Projects/assets/Spotify_Analytics_Graph.jpeg'
 
 
 function Projects() {
     return (
-    <div className="projects-page">
+    <main className="projects-page">
         <div className="project-container">
-            <div className='proj-pic'>
-                    <img src={caPage}></img>
+            <div className="project-visual species-visual" aria-hidden="true">
+                <div className="orbit orbit-one"></div>
+                <div className="orbit orbit-two"></div>
+                <div className="species-core">DNA</div>
+            </div>
+            <div className="description">
+                <div className="project-kicker">Bioinformatics · Data engineering</div>
+                <h2>Biodiversity &amp; Genomic Discovery Platform</h2>
+                <p>
+                    A Databricks platform in development to uncover genetically related organisms across
+                    geographically distant environments. It combines NCBI Sequence Read Archive data,
+                    sequencing workflows, and Bronze/Silver/Gold data layers to surface taxonomic and
+                    genomic relationships through an AI-assisted discovery agent.
+                </p>
+                <div className="project-tags" aria-label="Technology stack">
+                    <span>Databricks</span><span>Python</span><span>NCBI SRA</span><span>Bioinformatics</span><span>AI</span>
                 </div>
-                <div className="description">
-                    <h2>
-                        Carbon Emissions Analytics Platform
-                    </h2>
-                    <h4>
-                        Description
-                    </h4>
-                    <p>
-                        As part of my graduate coursework, I led a group of 4 students in the full-stack
-                        development of a comprehensive Carbon Analytics Platform. This platform was meticulously 
-                        developed using Docker containerization, ensuring extensibility and simplified deployment.
-                        My leadership was instrumental in delivering a user-friendly front-end 
-                        interface, enhancing accessibility and usability, and in orchestrating the integration of 
-                        engineering contributions into a cohesive platform using Git. I also deepened my understanding 
-                        in building robust Rest APIs to securely retrieve data from the PostgreSQL database and display
-                        it on the frontend. The platform design supports analytics visualization for companies intending 
-                        to better manage their carbon emissions or companies working with multiple clients to help identify
-                        areas of improvement in their clients' business processes. 
-                    </p>
-                    <h4>
-                        Technical Skills
-                    </h4>
-                    <p>
-                        Relational Database Design, PostgreSQL, FastAPI Rest API, Docker, SQLAlchemy, Python, and SQL
-                    </p>
+                <a className="project-link" href="https://github.com/kevin-nyquist/similar-species" target="_blank" rel="noreferrer">
+                    View project on GitHub <span aria-hidden="true">→</span>
+                </a>
+            </div>
+        </div>
+        <div className="project-container">
+            <div className="proj-pic-data4ga">
+                <img src={data4GA} alt="Environmental Justice Index" />
+            </div>
+            <div className="description">
+                <div className="project-kicker">Full-stack analytics platform</div>
+                <h2>Environmental Justice Index</h2>
+                <p>
+                    Contributed to environmental justice research through Science for Georgia by acquiring, cleaning, and structuring environmental and demographic datasets to support the development of the Environmental Justice (EJ) Index. Helped make complex public data more accessible and actionable, supporting efforts to identify environmental disparities and better understand the communities most affected by environmental risks.
+                </p>
+                <div className="project-tags" aria-label="Technology stack">
+                    <span>Python</span><span>ArcGIS</span><span>R</span>
+                </div>
+                 <a className="project-link" href="https://github.com/kevin-nyquist/similar-species" target="_blank" rel="noreferrer">
+                    View Science for Georgia Project <span aria-hidden="true">→</span>
+                </a>
+            </div>
+        </div>
+        <div className="project-container">
+            <div className='proj-pic'>
+                    <img src={caPage} alt="Carbon emissions analytics platform" />
+            </div>
+            <div className="description">
+                <div className="project-kicker">Full-stack analytics platform</div>
+                <h2>Carbon Emissions Analytics Platform</h2>
+                <p>
+                    As part of my graduate coursework, I led a group of 4 students in the full-stack
+                    development of a comprehensive Carbon Analytics Platform. This Dockerized platform
+                    helps companies visualize emissions data, identify improvement areas, and manage
+                    client sustainability performance.
+                </p>
+                <div className="project-tags" aria-label="Technology stack">
+                    <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>SQLAlchemy</span>
                 </div>
             </div>
+        </div>
         <div className="project-container">
             <div className='proj-pic'>
-                <img src={platform}></img>
+                <img src={platform} alt="Environmental sensor platform" />
             </div>
             <div className="description">
-                <h2>
-                    In-Situ Environmental Sensor Collection and Analytics Platform
-                </h2>
-                <h4>
-                    Description
-                </h4>
+                <div className="project-kicker">IoT · Environmental sensing</div>
+                <h2>In-Situ Environmental Sensor Platform</h2>
                 <p>
-                    The SitS system is an NSF-funded project aimed at creating a remote 
-                    sensing platform that is able to collect and store environmental data 
-                    without the need for outside power or network connections. The system 
-                    would automate data collection, allowing for cheap and reliable access
-                    to a large amount of environmental data regarding soil composition and health.
+                    An NSF-funded remote sensing system designed to collect and store environmental data
+                    without external power or network connections. I prototyped rugged hardware, developed
+                    software safeguards, and built failure logging that successfully diagnosed battery damage
+                    during field deployment.
                 </p>
-                <h4>
-                    Purpose
-                </h4>
-                <p>
-                    Our project created a reliable and low-cost data collection 
-                    method that required limited researcher interaction. Previously, 
-                    researchers have had to manually take soil core samples to retrieve
-                    the soil data we were targeting, and this is expensive and labor intensive
-                     for tracking long-term changes over time. Our platform can create a large 
-                     data set tracking changes in soil organic matter content in order to yield 
-                     a spatially and temporally significant data set that can be used
-                     to determine the changes in the health of the environment over time.
-                     
-                </p>
-                <h4>
-                    Progress
-                </h4>
-                <p> Utilizing the FabLab at UGA we constructed the platform to be deployed 
-                    in a saltwater marshland environment. Rapid prototyping was undertaken
-                    to make the platform suitable for outdoor deployment. We tested our platform 
-                    in a remote wetland area in Athens, GA to assess the reliability of sensing 
-                    operations and the platform's stability. I identified areas where there could
-                    be significant improvement, and I designed and implemented components to improve 
-                    the system's robustness with both software and structural improvements.
-                    My software failsafe mechanism helped prevent loss of data in low power or power
-                    failure scenarios, and it logged information to help diagnose the point of failure.
-                    This mechanism was used in our first test of the platform, successfully identifying 
-                    battery failure after water compromised the battery's housing.
-                </p>
+                <div className="project-tags" aria-label="Technology stack">
+                    <span>Rapid prototyping</span><span>Embedded systems</span><span>Field research</span><span>Data logging</span>
+                </div>
             </div>
         </div>
         <div className="project-container">
             <div className='proj-pic'>
-                <img src={spotify_platform}></img>
+                <img src={spotify_platform} alt="Spotify popularity analytics dashboard" />
             </div>
             <div className="description">
-                <h2>
-                    Spotify Song Popularity Analytics
-                </h2>
-                <h4>
-                    Description
-                </h4>
+                <div className="project-kicker">Machine learning · Data science</div>
+                <h2>Spotify Song Popularity Analytics</h2>
                 <p>
-                    I executed API requests to Spotify's WebAPI to create a dataset of popular songs on the platform. 
-                    With that data I was able to train SVM and Random Forest machine learning models to determine 
-                    the relation between certain attributes like 'danceability','energy', and 'valence' and a song's 
-                    popularity. With this I experimented with various techniques such as kernel selection, parameter 
-                    tuning, cross-validation, feature selection, bootstrapping, and ensemble methods to improve the 
-                    generalization of the models. I also performed visualization techniques on my findings to better
-                    present my results and identify areas of improvement. After presenting the results, I took feedback
-                    and improved model accuracy by 26% by performing hyperparameter tuning and enhancing data quality.
-
+                    Built a Spotify Web API dataset and trained SVM and Random Forest models to analyze
+                    relationships between song attributes and popularity. Iterative tuning, cross-validation,
+                    feature selection, and enhanced data quality improved model accuracy by 26%.
                 </p>
-                <h4>
-                    Technical Skills
-                </h4>
-                <p>
-                    ML Tools: Scikit-learn, Matplotlib, NumPy, and Pandas
-                </p>
-                <p>
-                    Jupyter Notebook, Python, Anaconda, Rest API, SVM, and Random Forest
-                </p>
-                
+                <div className="project-tags" aria-label="Technology stack">
+                    <span>Python</span><span>Scikit-learn</span><span>Pandas</span><span>NumPy</span><span>Matplotlib</span>
+                </div>
             </div>
         </div>
-        <div className="project-container">
-            <div className='proj-pic'>
-                <iframe className="figma" src="https://www.figma.com/embed?embed_host=share&url=https%3A%2F%2Fwww.figma.com%2Ffile%2Fl1KDACe5o4A8oKVqKu2lma%2FMilestone-3-Part-B%3Ftype%3Ddesign%26node-id%3D263%253A2%26t%3Dl8VfEwnCCR9MQVoN-1" allowFullScreen></iframe>
-            </div>
-            <div className="description">
-                <h2>
-                    UX Redesign RampantStrategy
-                </h2>
-                <h4>
-                    Description
-                </h4>
-                <p>
-                    Educational technology is meant to aid in student learning and interaction with the instructor, but Rampant Strategy, a tool for educational technology, failed to facilitate communication effectively.
-                    In response to this, we created a new, accessible website experience to foster a collaborative learning environment and promote clear communication between instructor and student.
-                    For further detail check out our website designs using the popular UI design tool Figma.
-                </p>
-            </div>
-        </div>
-    </div>
+    </main>
     )
 }
 

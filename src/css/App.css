@@ -1,19 +1,15 @@
 #root {
   width: 100%;
   min-width: 320px;
-  align-items: center;
 }
 
 .App {
-  display: flex;
-  flex-direction: column;
+  width: 100%;
 }
 
 .container {
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
+  width: 100%;
+  min-height: calc(100vh - 72px);
 }
 
 .bottom-banner {
@@ -61,8 +57,8 @@
   display: flex;
   flex-direction: column;
   align-items: center;
-  width: fit-content;
-  margin: 40px auto;
+  width: min(1120px, calc(100% - 40px));
+  margin: 0 auto 72px;
   max-height: 500px;
   overflow: overlay;
   scroll-behavior: auto;
@@ -72,9 +68,16 @@
   box-shadow: 5px 5px 15px black;
   
   .res-title {
-    position: left;
-    color: black;
-    height:fit-content;
-    margin: 8px;
+    margin: 0 0 18px;
+    color: #172033;
+    font-size: 28px;
+    letter-spacing: -0.03em;
+  }
+}
+
+@media (max-width: 640px) {
+  .resume-container {
+    width: calc(100% - 32px);
+    margin-bottom: 40px;
   }
 }
