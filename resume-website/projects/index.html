@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Redirecting to Kevin Nyquist's portfolio</title>
+    <link rel="canonical" href="https://kevin-nyquist.github.io/">
+    <meta http-equiv="refresh" content="0; url=https://kevin-nyquist.github.io/">
+  </head>
+  <body>
+    <script>
+      (function () {
+        var prefix = '/resume-website';
+        var path = window.location.pathname;
+        var remainder = path.indexOf(prefix) === 0 ? path.slice(prefix.length) : '/';
+        if (!remainder) remainder = '/';
+        var target = 'https://kevin-nyquist.github.io' + remainder + window.location.search + window.location.hash;
+        window.location.replace(target);
+      }());
+    </script>
+  </body>
+</html>
