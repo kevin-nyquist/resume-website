@@ -65,6 +65,9 @@ function Projects() {
                 <div className="project-tags" aria-label="Technology stack">
                     <span>Python</span><span>FastAPI</span><span>PostgreSQL</span><span>Docker</span><span>SQLAlchemy</span>
                 </div>
+                <a className="project-link" href="https://github.com/kevin-nyquist/DB_term_project" target="_blank" rel="noreferrer">
+                    View project on GitHub <span aria-hidden="true">→</span>
+                </a>
             </div>
         </div>
         <div className="project-container">

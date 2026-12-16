@@ -10,10 +10,10 @@ function AboutMe() {
                 <p className="bio-summary">
                     I'm Kevin, a University of Georgia graduate with an M.S. and B.S. in Computer Science. I'm an engineer driven by curiosity and a passion for solving complex, real-world problems through technology.    
                 </p>
-                <p>
+                <p className="bio-summary">
                     I build AI-powered workflows, data infrastructure, and analytics solutions that connect disparate systems and turn complex, evolving data into actionable insights. With experience across Microsoft Azure, Databricks, and production engineering, I focus on building reliable, interpretable systems that deliver measurable impact.
                 </p>
-                <p>
+                <p className="bio-summary">
                     I'm particularly interested in the intersection of AI, data, and infrastructure — exploring how emerging technologies can make systems smarter, operations more efficient, and technology more useful in the world around us.
                 </p>
                 <div className="hero-actions">
