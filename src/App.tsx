@@ -12,13 +12,19 @@ function App() {
         <NavBar />
         <div className="container">
           <Routes>
+            <Route path="/" element={<Home />} />
+            <Route path="/projects" element={<Projects />} />
+            <Route path="/resume" element={<Resume />} />
+            <Route path="/extracurriculars" element={<Extracurriculars />} />
+
+            {/* Legacy routes kept working for existing bookmarks. */}
             <Route path="/resume-website" element={<Home />} />
             <Route path="/resume-website/projects" element={<Projects />} />
             <Route path="/resume-website/resume" element={<Resume />} />
             <Route path="/resume-website/extracurriculars" element={<Extracurriculars />} />
           </Routes>
         </div>
-      </>
+    </>
   )
 }
 

@@ -2,7 +2,7 @@
   "name": "resume-website",
   "version": "1.0.1",
   "description": "Resume website",
-  "homepage": "https://kevin-nyquist.github.io/resume-website/",
+  "homepage": "https://kevin-nyquist.github.io/",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
     "dev": "vite",
