@@ -1,30 +1,22 @@
 <!DOCTYPE html>
 <html lang="en">
   <head>
-    <meta charset="UTF-8" />
-    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <meta charSet="utf-8">
-    <title>Resume Website</title>
-    <script type="text/javascript">
-      (function (l) {
-        if (l.search[1] === "/") {
-          var decoded = l.search
-            .slice(1)
-            .split("&")
-            .map(function (s) {
-              return s.replace(/~and~/g, "&");
-            })
-            .join("?");
-          window.history.replaceState(null, null, l.pathname.slice(0, -1) + decoded + l.hash);
-        }
-      })(window.location);
-    </script>
-    <script type="module" crossorigin src="/resume-website/assets/index-da7880d5.js"></script>
-    <link rel="stylesheet" href="/resume-website/assets/index-79ae2b02.css">
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Redirecting to Kevin Nyquist's portfolio</title>
+    <link rel="canonical" href="https://kevin-nyquist.github.io/">
+    <meta http-equiv="refresh" content="0; url=https://kevin-nyquist.github.io/">
   </head>
   <body>
-    <div id="root"></div>
-    
+    <script>
+      (function () {
+        var prefix = '/resume-website';
+        var path = window.location.pathname;
+        var remainder = path.indexOf(prefix) === 0 ? path.slice(prefix.length) : '/';
+        if (!remainder) remainder = '/';
+        var target = 'https://kevin-nyquist.github.io' + remainder + window.location.search + window.location.hash;
+        window.location.replace(target);
+      }());
+    </script>
   </body>
 </html>
