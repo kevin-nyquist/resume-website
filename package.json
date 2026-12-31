@@ -9,7 +9,7 @@
     "build": "tsc && vite build",
     "preview": "vite preview",
     "predeploy": "npm run build",
-    "deploy": "gh-pages -d dist"
+    "deploy": "gh-pages -d dist -b main -r https://github.com/kevin-nyquist/kevin-nyquist.github.io.git -m \"Deploy portfolio updates\""
   },
   "repository": {
     "type": "git",
@@ -22,15 +22,14 @@
     "react": "^18.2.0",
     "react-bootstrap": "^2.9.0",
     "react-dom": "^18.2.0",
-    "react-router-dom": "^6.16.0",
-    "vite": "^4.4.9"
+    "react-router-dom": "^7.18.8"
   },
   "devDependencies": {
     "@types/react": "^18.0.27",
     "@types/react-dom": "^18.0.10",
-    "@vitejs/plugin-react": "^3.1.0",
+    "@vitejs/plugin-react": "^6.4.0",
     "gh-pages": "^6.0.0",
     "typescript": "^4.9.3",
-    "vite": "^4.1.0"
+    "vite": "^8.4.6"
   }
 }
